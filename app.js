@@ -7,63 +7,1336 @@
 
 // 1. Dicionário de Lojas por Investida (Redes Oficiais Plurix)
 const LOJAS_INVESTIDAS = {
-  'Boa Supermercados': [
-    { id: 'BOA-01', nome: 'Loja 01 - Jundiaí (Centro)' },
-    { id: 'BOA-02', nome: 'Loja 02 - Jundiaí (Ponte São João)' },
-    { id: 'BOA-03', nome: 'Loja 03 - Jundiaí (Vila Arens)' },
-    { id: 'BOA-04', nome: 'Loja 04 - Jundiaí (Hortolândia)' },
-    { id: 'BOA-05', nome: 'Loja 05 - Jundiaí (Retiro)' },
-    { id: 'BOA-06', nome: 'Loja 06 - Várzea Paulista' },
-    { id: 'BOA-08', nome: 'Loja 08 - Campo Limpo Paulista' },
-    { id: 'BOA-10', nome: 'Loja 10 - Jundiaí (Caxambu)' },
-    { id: 'BOA-12', nome: 'Loja 12 - Cabreúva (Jacaré)' },
-    { id: 'BOA-14', nome: 'Loja 14 - Francisco Morato' },
-    { id: 'BOA-16', nome: 'Loja 16 - Jundiaí (Eloy Chaves)' },
-    { id: 'BOA-17', nome: 'Loja 17 - Franco da Rocha' },
-    { id: 'BOA-21', nome: 'Loja 21 - Sorocaba (Maria Eugênia)' },
-    { id: 'BOA-23', nome: 'Loja 23 - Sorocaba (Olga)' },
-    { id: 'BOA-27', nome: 'Loja 27 - Jundiaí (Pedreira)' },
-    { id: 'BOA-CD', nome: 'CD Logístico Jundiaí / Sede' },
-    { id: 'BOA-OUTRO', nome: 'Outro Imóvel / Terreno' }
+  "Boa Supermercados": [
+    {
+      "id": "BOA-0001",
+      "codigo": "0001",
+      "nome": "0001 · Hortolândia",
+      "endereco": "Rua Marília, 60 – Vila Hortolândia, CEP 13.214-302, Jundiaí – SP",
+      "cnpj": "50.948.371/0001-78"
+    },
+    {
+      "id": "BOA-0002",
+      "codigo": "0002",
+      "nome": "0002 · Retiro",
+      "endereco": "Rua Reinaldo Orsi, 50 – Retiro, CEP 13.211-133, Jundiaí – SP",
+      "cnpj": "50.948.371/0002-59"
+    },
+    {
+      "id": "BOA-0003",
+      "codigo": "0003",
+      "nome": "0003 · Imigrantes",
+      "endereco": "Av. dos Imigrantes Italianos, 1973 – Ponte São João, CEP 13.218-090, Jundiaí – SP",
+      "cnpj": "50.948.371/0004-10"
+    },
+    {
+      "id": "BOA-0004",
+      "codigo": "0004",
+      "nome": "0004 · Maxi Shopping",
+      "endereco": "Av. Antonio Frederico Ozanan, 6000 – Loja 1001A, Vila Rio Branco, CEP 13.215-900, Jundiaí – SP",
+      "cnpj": "50.948.371/0005-00"
+    },
+    {
+      "id": "BOA-0005",
+      "codigo": "0005",
+      "nome": "0005 · Cabreúva",
+      "endereco": "Rua Maranhão, 256 – Jacaré, CEP 13.318-000, Cabreúva – SP",
+      "cnpj": "50.948.371/0006-82"
+    },
+    {
+      "id": "BOA-0006",
+      "codigo": "0006",
+      "nome": "0006 · Osmundo",
+      "endereco": "Av. Osmundo dos Santos Pellegrini, 1000 – Recanto IV Centenário, CEP 13.211-745, Jundiaí – SP",
+      "cnpj": "50.948.371/0007-63"
+    },
+    {
+      "id": "BOA-0008",
+      "codigo": "0008",
+      "nome": "0008 · Várzea",
+      "endereco": "Av. Bertioga, s/n – Vila Tupi, CEP 13.225-000, Várzea Paulista – SP",
+      "cnpj": "50.948.371/0009-25"
+    },
+    {
+      "id": "BOA-0009",
+      "codigo": "0009",
+      "nome": "0009 · Rami",
+      "endereco": "Rua Bom Jesus de Pirapora, 2881 – Vila Rami, CEP 13.206-305, Jundiaí – SP",
+      "cnpj": "50.948.371/0010-69"
+    },
+    {
+      "id": "BOA-0010",
+      "codigo": "0010",
+      "nome": "0010 · Morato",
+      "endereco": "Rua Demerson Gomes Romano, 386 – Centro, CEP 07.902-000, Francisco Morato – SP",
+      "cnpj": "50.948.371/0011-40"
+    },
+    {
+      "id": "BOA-0011",
+      "codigo": "0011",
+      "nome": "0011 · Vila Liberdade",
+      "endereco": "Av. Itatiba, 150 – Vila Liberdade, CEP 13.215-250, Jundiaí – SP",
+      "cnpj": "50.948.371/0012-20"
+    },
+    {
+      "id": "BOA-0012",
+      "codigo": "0012",
+      "nome": "0012 · Sorocaba",
+      "endereco": "Rua Coronel Nogueira Padilha, 2112 – Vila Hortência, CEP 18.020-003, Sorocaba – SP",
+      "cnpj": "50.948.371/0013-01"
+    },
+    {
+      "id": "BOA-0013",
+      "codigo": "0013",
+      "nome": "0013 · Centro",
+      "endereco": "Rua Lázaro Rubens Moreira da Silva, 192 – Parque da Represa, CEP 13.214-552, Jundiaí – SP",
+      "cnpj": "50.948.371/0014-92"
+    },
+    {
+      "id": "BOA-0014",
+      "codigo": "0014",
+      "nome": "0014 · Vila Arens",
+      "endereco": "Avenida Doutor Olavo Guimarães, 253 – Vila Arens I, CEP 13.201-760, Jundiaí – SP",
+      "cnpj": "50.948.371/0015-73"
+    },
+    {
+      "id": "BOA-0015",
+      "codigo": "0015",
+      "nome": "0015 · Dom Jundiaí",
+      "endereco": "Rua do Retiro, 925 – Vila Virgínia, CEP 13.209-000, Jundiaí – SP",
+      "cnpj": "50.948.371/0016-54"
+    },
+    {
+      "id": "BOA-0016",
+      "codigo": "0016",
+      "nome": "0016 · Campo Limpo",
+      "endereco": "Av. Alfrield Krupp, 600, CEP 13.230-060, Campo Limpo Paulista – SP",
+      "cnpj": "50.948.371/0017-35"
+    },
+    {
+      "id": "BOA-0017",
+      "codigo": "0017",
+      "nome": "0017 · Eloy",
+      "endereco": "Av. Benedicto Castilho de Andrade, 1300, CEP 13.212-070, Jundiaí – SP",
+      "cnpj": "50.948.371/0018-16"
+    },
+    {
+      "id": "BOA-0019",
+      "codigo": "0019",
+      "nome": "0019 · Samuel Martins",
+      "endereco": "Avenida Quatorze de Dezembro, 2333 – Vila Mafalda, CEP 13.206-105, Jundiaí – SP",
+      "cnpj": "50.948.371/0020-30"
+    },
+    {
+      "id": "BOA-0021",
+      "codigo": "0021",
+      "nome": "0021 · Parque Centenário",
+      "endereco": "Rodovia Vereador Geraldo Dias, s/n, Km 70,5 – Parque Centenário, CEP 13.214-788, Jundiaí – SP",
+      "cnpj": "50.948.371/0022-00"
+    },
+    {
+      "id": "BOA-0022",
+      "codigo": "0022",
+      "nome": "0022 · Valinhos",
+      "endereco": "Rua 13 de Maio, nº 1008 – Vila Olívio, CEP 13.276-020, Valinhos – SP",
+      "cnpj": "50.948.371/0023-83"
+    },
+    {
+      "id": "BOA-0023",
+      "codigo": "0023",
+      "nome": "0023 · Paulínia",
+      "endereco": "Avenida Caldas Carvalho, CEP 13.145-005, Paulínia – SP",
+      "cnpj": "50.948.371/0024-64"
+    },
+    {
+      "id": "BOA-0024",
+      "codigo": "0024",
+      "nome": "0024 · Dom Sorocaba",
+      "endereco": "Avenida Antonio Carlos Comitre, nº 245 – Parque Campolim, CEP 18.047-620, Sorocaba – SP",
+      "cnpj": "50.948.371/0025-45"
+    },
+    {
+      "id": "BOA-0025",
+      "codigo": "0025",
+      "nome": "0025 · Votorantim",
+      "endereco": "Avenida Antonio Castanharo, nº 705 – Parque Jataí, CEP 18.117-330, Votorantim – SP",
+      "cnpj": "50.948.371/0026-26"
+    },
+    {
+      "id": "BOA-0026",
+      "codigo": "0026",
+      "nome": "0026 · Dom Orosimbo",
+      "endereco": "Avenida Orosimbo Maia, nº 2223 – Cambuí, CEP 13.024-035, Campinas – SP",
+      "cnpj": "50.948.371/0027-07"
+    },
+    {
+      "id": "BOA-0027",
+      "codigo": "0027",
+      "nome": "0027 · Pedreira",
+      "endereco": "Avenida Papa João XXIII, CEP 13.923-006, Pedreira – SP",
+      "cnpj": "50.948.371/0028-98"
+    },
+    {
+      "id": "BOA-0029",
+      "codigo": "0029",
+      "nome": "0029 · Jundiaí Shopping",
+      "endereco": "Avenida Nove de Julho, nº 3333 – Anhangabaú, CEP 13.208-056, Jundiaí – SP",
+      "cnpj": "50.948.371/0030-02"
+    },
+    {
+      "id": "BOA-0018",
+      "codigo": "0018",
+      "nome": "0018 · CD Boa Novo / Galpões Jundiaí (Loja 18)",
+      "endereco": "Av. Odila Chaves Rodrigues, 1200 Galpões 3,4,5",
+      "cnpj": "50.948.371/0019-05"
+    },
+    {
+      "id": "BOA-0028",
+      "codigo": "0028",
+      "nome": "0028 · Galpão Distrito Industrial Jundiaí (Loja 28)",
+      "endereco": "Av. Eng. João Fernandes Gimenes Molina, 12",
+      "cnpj": "50.948.371/0029-79"
+    },
+    {
+      "id": "BOA-0020",
+      "codigo": "0020",
+      "nome": "0020 · BOA",
+      "endereco": "AVENIDA ARTERIAL SUL",
+      "cnpj": "50.948.371/0021-11"
+    },
+    {
+      "id": "BOA-0030",
+      "codigo": "0030",
+      "nome": "0030 · LOJA - PLURIX",
+      "endereco": "Alameda dos Jurupis",
+      "cnpj": "50.948.371/0031-93"
+    },
+    {
+      "id": "BOA-0031",
+      "codigo": "0031",
+      "nome": "0031 · 31 - DOMJASMIM",
+      "endereco": "RUA JASMIM",
+      "cnpj": "50.948.371/0032-74"
+    },
+    {
+      "id": "BOA-OUTRO",
+      "codigo": "",
+      "nome": "Outro Imóvel / Terreno",
+      "endereco": "Informe o endereço nas observações",
+      "cnpj": ""
+    }
   ],
-  'Amigão': [
-    { id: 'AMG-01', nome: 'Loja 01 - Lins (Centro)' },
-    { id: 'AMG-02', nome: 'Loja 02 - Lins (Junqueira)' },
-    { id: 'AMG-05', nome: 'Loja 05 - Marília' },
-    { id: 'AMG-08', nome: 'Loja 08 - Araçatuba' },
-    { id: 'AMG-12', nome: 'Loja 12 - Birigui' },
-    { id: 'AMG-15', nome: 'Loja 15 - São José do Rio Preto' },
-    { id: 'AMG-18', nome: 'Loja 18 - Promissão' },
-    { id: 'AMG-22', nome: 'Loja 22 - Penápolis' },
-    { id: 'AMG-59', nome: 'Loja 59 - Tupã' },
-    { id: 'AMG-100', nome: 'Loja 100 - Fernandópolis' },
-    { id: 'AMG-CD', nome: 'Centro de Distribuição Amigão' },
-    { id: 'AMG-OUTRO', nome: 'Outro Imóvel / Terreno' }
+  "Amigão": [
+    {
+      "id": "AMG-0001",
+      "codigo": "0001",
+      "nome": "0001 · Brasil",
+      "endereco": "Av. Brasil, 4724 - Zona 4, CEP: 87015-280, Maringá - PR",
+      "cnpj": "11.517.841/0022-11"
+    },
+    {
+      "id": "AMG-0002",
+      "codigo": "0002",
+      "nome": "0002 · Amigão - Palmeiras",
+      "endereco": "Av. das Palmeiras, 356 - Parque das Palmeiras, CEP: 87023-280, Maringá - PR",
+      "cnpj": "11.517.841/0017-54"
+    },
+    {
+      "id": "AMG-0004",
+      "codigo": "0004",
+      "nome": "0004 · Amigão - Paranavai",
+      "endereco": "Av. Pernambuco, 999 - Centro, CEP: 87705-000, Paranavaí - PR",
+      "cnpj": "11.517.841/0006-00"
+    },
+    {
+      "id": "AMG-0005",
+      "codigo": "0005",
+      "nome": "0005 · Dourados",
+      "endereco": "Rua Major Capile, 4025 - Vila Maxwell, CEP: 79830-030, Dourados - MS",
+      "cnpj": "11.517.841/0034-55"
+    },
+    {
+      "id": "AMG-0006",
+      "codigo": "0006",
+      "nome": "0006 · Cerro Azul",
+      "endereco": "Av. Cerro Azul, 979 - Zona 02, CEP: 87010-000, Maringá - PR",
+      "cnpj": "11.517.841/0016-73"
+    },
+    {
+      "id": "AMG-0007",
+      "codigo": "0007",
+      "nome": "0007 · Jandaia do Sul",
+      "endereco": "Rua Marechal Cândido Rondon, 744 - Centro, CEP: 86900-000, Jandaia do Sul - PR",
+      "cnpj": "11.517.841/0027-26"
+    },
+    {
+      "id": "AMG-0008",
+      "codigo": "0008",
+      "nome": "0008 · Paranavai II",
+      "endereco": "Rua Manoel Ribas, 2444 - Centro, CEP: 87704-000, Paranavaí - PR",
+      "cnpj": "11.517.841/0007-82"
+    },
+    {
+      "id": "AMG-0009",
+      "codigo": "0009",
+      "nome": "0009 · Amigão - Morangueira",
+      "endereco": "Av. Morangueira, 1505 - Vila Morangueira, CEP: 87033-070, Maringá - PR",
+      "cnpj": "11.517.841/0011-69"
+    },
+    {
+      "id": "AMG-0011",
+      "codigo": "0011",
+      "nome": "0011 · Amigão - Tamandaré",
+      "endereco": "Av. Tamandaré, 903 - Centro, CEP: 87013-210, Maringá - PR",
+      "cnpj": "11.517.841/0010-88"
+    },
+    {
+      "id": "AMG-0013",
+      "codigo": "0013",
+      "nome": "0013 · Cianorte - Edson Lima",
+      "endereco": "Av. Edson Lima Souto, 40 - Zona 02, CEP: 87200-000, Cianorte - PR",
+      "cnpj": "11.517.841/0004-30"
+    },
+    {
+      "id": "AMG-0018",
+      "codigo": "0018",
+      "nome": "0018 · Londrina I",
+      "endereco": "Av. Maringá, 830 - Jardim Quebec, CEP: 86060-000, Londrina - PR",
+      "cnpj": "11.517.841/0030-21"
+    },
+    {
+      "id": "AMG-0019",
+      "codigo": "0019",
+      "nome": "0019 · Londrina II",
+      "endereco": "Av. Tiradentes, 1241 - Centro, CEP: 86070-520, Londrina - PR",
+      "cnpj": "11.517.841/0033-74"
+    },
+    {
+      "id": "AMG-0022",
+      "codigo": "0022",
+      "nome": "0022 · Amigão - Brasil Rocha Pombo",
+      "endereco": "Av. Brasil, 2821 - Zona 01, CEP: 87013-030, Maringá - PR",
+      "cnpj": "11.517.841/0015-92"
+    },
+    {
+      "id": "AMG-0024",
+      "codigo": "0024",
+      "nome": "0024 · Arapongas",
+      "endereco": "Rua Dançarino Rosado, 556 - Parque Veneza, CEP: 86701-660, Arapongas - PR",
+      "cnpj": "11.517.841/0037-06"
+    },
+    {
+      "id": "AMG-0025",
+      "codigo": "0025",
+      "nome": "0025 · Toledo",
+      "endereco": "Av. Maripá, 5267 - Centro, CEP: 85901-000, Toledo - PR",
+      "cnpj": "11.517.841/0038-89"
+    },
+    {
+      "id": "AMG-0027",
+      "codigo": "0027",
+      "nome": "0027 · Birigui Saudade",
+      "endereco": "Rua Saudade, 1004 - Centro, CEP: 16200-275, Birigui - SP",
+      "cnpj": "11.517.841/0043-46"
+    },
+    {
+      "id": "AMG-0030",
+      "codigo": "0030",
+      "nome": "0030 · Cornelio II",
+      "endereco": "Rua Benjamin Constant, 669 - Centro, CEP: 86300-000, Cornélio Procópio - PR",
+      "cnpj": "11.517.841/0044-27"
+    },
+    {
+      "id": "AMG-0031",
+      "codigo": "0031",
+      "nome": "0031 · Fernandópolis",
+      "endereco": "Av. Lietrio Grecco, 600 Sala 60 - Vila São Fernando, CEP: 15608-060, Fernandópolis - SP",
+      "cnpj": "11.517.841/0045-08"
+    },
+    {
+      "id": "AMG-0032",
+      "codigo": "0032",
+      "nome": "0032 · Gastão",
+      "endereco": "Av. Arquiteto Nildo Ribeiro Rocha, 343 - Jardim Ipanema, CEP: 87053-330, Maringá - PR",
+      "cnpj": "11.517.841/0048-50"
+    },
+    {
+      "id": "AMG-0033",
+      "codigo": "0033",
+      "nome": "0033 · Bandeirantes",
+      "endereco": "Av. Bandeirantes, 1597 - Centro, CEP: 86360-000, Bandeirantes - PR",
+      "cnpj": "11.517.841/0050-75"
+    },
+    {
+      "id": "AMG-0034",
+      "codigo": "0034",
+      "nome": "0034 · Amigão - Rolândia",
+      "endereco": "Av. Presidente Getúlio Vargas, 1614 - Centro, CEP: 86600-099, Rolândia - PR",
+      "cnpj": "11.517.841/0064-70"
+    },
+    {
+      "id": "AMG-0035",
+      "codigo": "0035",
+      "nome": "0035 · Cianorte III",
+      "endereco": "Av. Pará, 437 - Novo Centro, CEP: 87200-079, Cianorte - PR",
+      "cnpj": "11.517.841/0065-51"
+    },
+    {
+      "id": "AMG-0036",
+      "codigo": "0036",
+      "nome": "0036 · Paicandu",
+      "endereco": "Av. Ivaí, 2084 - Lote 166 REM1, CEP: 87140-000, Paiçandu - PR",
+      "cnpj": "11.517.841/0067-13"
+    },
+    {
+      "id": "AMG-0037",
+      "codigo": "0037",
+      "nome": "0037 · Umuarama II",
+      "endereco": "Av. Manaus, 2595 - Zona I, CEP: 87501-060, Umuarama - PR",
+      "cnpj": "11.517.841/0066-32"
+    },
+    {
+      "id": "AMG-0038",
+      "codigo": "0038",
+      "nome": "0038 · Amigão - Guaiapo",
+      "endereco": "Av. Guaiapó, 1881 - Bom Jardim, CEP: 87047-731, Maringá - PR",
+      "cnpj": "11.517.841/0070-19"
+    },
+    {
+      "id": "AMG-0039",
+      "codigo": "0039",
+      "nome": "0039 · Ourinhos",
+      "endereco": "Rua Cardoso Ribeiro, 970 - Ourinhos Plaza Shopping - Centro, CEP: 19912-120, Ourinhos - SP",
+      "cnpj": "11.517.841/0068-02"
+    },
+    {
+      "id": "AMG-0041",
+      "codigo": "0041",
+      "nome": "0041 · Lins - Olavo Bilac",
+      "endereco": "Rua Olavo Bilac, 62 - Centro, CEP: 16400-075, Lins - SP",
+      "cnpj": "11.517.841/0051-56"
+    },
+    {
+      "id": "AMG-0042",
+      "codigo": "0042",
+      "nome": "0042 · Lins Floriano",
+      "endereco": "Rua Paulo Aparecido Giraldi, 02 - Centro, CEP: 16400-046, Lins - SP",
+      "cnpj": "11.517.841/0052-37"
+    },
+    {
+      "id": "AMG-0043",
+      "codigo": "0043",
+      "nome": "0043 · Assis",
+      "endereco": "Av. Walter Antônio Fontana - Vila Cláudia, CEP: 19815-340, Assis - SP",
+      "cnpj": "11.517.841/0056-60"
+    },
+    {
+      "id": "AMG-0044",
+      "codigo": "0044",
+      "nome": "0044 · Birigui Miragaia",
+      "endereco": "Av. Euclides Miragaia, 1836 - Jardim Pérola, CEP: 16200-270, Birigui - SP",
+      "cnpj": "11.517.841/0057-41"
+    },
+    {
+      "id": "AMG-0045",
+      "codigo": "0045",
+      "nome": "0045 · Aracatuba",
+      "endereco": "Av. Waldemar Alves, 1646 B - Jardim Brasil, CEP: 16074-000, Araçatuba - SP",
+      "cnpj": "11.517.841/0059-03"
+    },
+    {
+      "id": "AMG-0046",
+      "codigo": "0046",
+      "nome": "0046 · Promissao",
+      "endereco": "Rua Sassaichi Masaki, 663, CEP: 16370-000, Promissão - SP",
+      "cnpj": "11.517.841/0060-47"
+    },
+    {
+      "id": "AMG-0047",
+      "codigo": "0047",
+      "nome": "0047 · Lins Junqueira",
+      "endereco": "Av. São Paulo, 441 - Vila Guararapes, CEP: 16403-020, Lins - SP",
+      "cnpj": "11.517.841/0054-07"
+    },
+    {
+      "id": "AMG-0048",
+      "codigo": "0048",
+      "nome": "0048 · Silvares",
+      "endereco": "Rua Silvares, 103 - Patrimônio Silvares, CEP: 16201-013, Birigui - SP",
+      "cnpj": "11.517.841/0058-22"
+    },
+    {
+      "id": "AMG-0049",
+      "codigo": "0049",
+      "nome": "0049 · Noroeste",
+      "endereco": "Av. Noroeste, 500 - Centro, CEP: 16370-000, Promissão - SP",
+      "cnpj": "11.517.841/0061-28"
+    },
+    {
+      "id": "AMG-0050",
+      "codigo": "0050",
+      "nome": "0050 · Marília",
+      "endereco": "Av. João Ramalho, 634 - Parque São Jorge, CEP: 17520-240, Marília - SP",
+      "cnpj": "11.517.841/0062-09"
+    },
+    {
+      "id": "AMG-0052",
+      "codigo": "0052",
+      "nome": "0052 · Tuiuti",
+      "endereco": "Av. Tuiuti, 1672 - Vila Morangueira, CEP: 87040-360, Maringá - PR",
+      "cnpj": "11.517.841/0019-16"
+    },
+    {
+      "id": "AMG-0054",
+      "codigo": "0054",
+      "nome": "0054 · Sarandi",
+      "endereco": "Rua Guaiapó, 483 - Centro, CEP: 87111-120, Sarandi - PR",
+      "cnpj": "11.517.841/0026-45"
+    },
+    {
+      "id": "AMG-0055",
+      "codigo": "0055",
+      "nome": "0055 · Mandaguari",
+      "endereco": "Rua Manoel Antunes Pereira - Centro, CEP: 86975-000, Mandaguari - PR",
+      "cnpj": "11.517.841/0028-07"
+    },
+    {
+      "id": "AMG-0056",
+      "codigo": "0056",
+      "nome": "0056 · Apucarana",
+      "endereco": "Av. Curitiba, 2256-A - Centro, CEP: 86800-000, Apucarana - PR",
+      "cnpj": "11.517.841/0003-59"
+    },
+    {
+      "id": "AMG-0057",
+      "codigo": "0057",
+      "nome": "0057 · Brasil III",
+      "endereco": "Av. Brasil, 7225 - Zona 05, CEP: 87010-465, Maringá - PR",
+      "cnpj": "11.517.841/0008-63"
+    },
+    {
+      "id": "AMG-0058",
+      "codigo": "0058",
+      "nome": "0058 · Amigão - Alvorada",
+      "endereco": "Av. Lucílio de Held, 1477 - Jardim Alvorada, CEP: 87033-230, Maringá - PR",
+      "cnpj": "11.517.841/0029-98"
+    },
+    {
+      "id": "AMG-0059",
+      "codigo": "0059",
+      "nome": "0059 · Amigão - Ney Braga",
+      "endereco": "Av. Alziro Zarur, 1575 - Conjunto Residencial Ney Braga, CEP: 87083-130, Maringá - PR",
+      "cnpj": "11.517.841/0023-00"
+    },
+    {
+      "id": "AMG-0060",
+      "codigo": "0060",
+      "nome": "0060 · Cornelio I",
+      "endereco": "Rua Paraíba, 433 - Centro, CEP: 86300-000, Cornélio Procópio - PR",
+      "cnpj": "11.517.841/0002-78"
+    },
+    {
+      "id": "AMG-0062",
+      "codigo": "0062",
+      "nome": "0062 · Mandacarú",
+      "endereco": "Av. Mandacaru, 277 - Jardim Maravilha, CEP: 87080-000, Maringá - PR",
+      "cnpj": "11.517.841/0018-35"
+    },
+    {
+      "id": "AMG-0063",
+      "codigo": "0063",
+      "nome": "0063 · Bento Munhoz",
+      "endereco": "Av. Pedro Taques, 294 - Zona Industrial, CEP: 87030-000, Maringá - PR",
+      "cnpj": "11.517.841/0012-40"
+    },
+    {
+      "id": "AMG-0064",
+      "codigo": "0064",
+      "nome": "0064 · Marialva",
+      "endereco": "Rua Cypriano Parpinelli, 1070 - Centro, CEP: 86990-000, Marialva - PR",
+      "cnpj": "11.517.841/0024-83"
+    },
+    {
+      "id": "AMG-0065",
+      "codigo": "0065",
+      "nome": "0065 · Umuarama I",
+      "endereco": "Av. Paraná, 5885 - Zona 03, CEP: 87502-000, Umuarama - PR",
+      "cnpj": "11.517.841/0035-36"
+    },
+    {
+      "id": "AMG-0066",
+      "codigo": "0066",
+      "nome": "0066 · Amigão - Catedral",
+      "endereco": "Rua Amazonas, 3638 - Centro, CEP: 15500-004, Votuporanga - SP",
+      "cnpj": "11.517.841/0071-08"
+    },
+    {
+      "id": "AMG-0067",
+      "codigo": "0067",
+      "nome": "0067 · Votuporanga - Pozzobon",
+      "endereco": "Av. Emilio Arroyo Hernandes, 2749 - Pozzobon, CEP: 15503-027, Votuporanga - SP",
+      "cnpj": "11.517.841/0072-80"
+    },
+    {
+      "id": "AMG-0068",
+      "codigo": "0068",
+      "nome": "0068 · Amigão - Penápolis",
+      "endereco": "Rua Augusto Pereira de Morais, 472 - Jardim Penápolis, CEP: 16303-040, Penápolis - SP",
+      "cnpj": "11.517.841/0074-42"
+    },
+    {
+      "id": "AMG-0069",
+      "codigo": "0069",
+      "nome": "0069 · Três Lagoas",
+      "endereco": "Av. Jamil Jorge Salomão, 3807 - Portal das Araras, CEP: 79644-900, Três Lagoas - MS",
+      "cnpj": "11.517.841/0075-23"
+    },
+    {
+      "id": "AMG-0070",
+      "codigo": "0070",
+      "nome": "0070 · São José do Rio Preto",
+      "endereco": "Av. Antonio Antunes Junior, 5700 - Jardim Planalto, CEP: 15046-670, São José do Rio Preto - SP",
+      "cnpj": "11.517.841/0076-04"
+    },
+    {
+      "id": "AMG-0073",
+      "codigo": "0073",
+      "nome": "0073 · Londrina Zona Norte",
+      "endereco": "Av. da Liberdade, 55 - Carnascialli, CEP: 86077-080, Londrina - PR",
+      "cnpj": "11.517.841/0083-33"
+    },
+    {
+      "id": "AMG-0074",
+      "codigo": "0074",
+      "nome": "0074 · Prudente",
+      "endereco": "Av. Joaquim Constantino, 1896 - Vila Formosa, CEP: 19050-220, Presidente Prudente - SP",
+      "cnpj": "11.517.841/0084-14"
+    },
+    {
+      "id": "AMG-0075",
+      "codigo": "0075",
+      "nome": "0075 · Sjrp Mirassolandia",
+      "endereco": "Av. Alfredo Teodoro, 2001 - Jardim das Oliveiras, CEP: 15047-000, São José do Rio Preto - SP",
+      "cnpj": "11.517.841/0085-03"
+    },
+    {
+      "id": "AMG-0076",
+      "codigo": "0076",
+      "nome": "0076 · Espanha",
+      "endereco": "Rua Espanha, 399 - Bom Jardim, CEP: 15084-080, São José do Rio Preto - SP",
+      "cnpj": "11.517.841/0086-86"
+    },
+    {
+      "id": "AMG-0077",
+      "codigo": "0077",
+      "nome": "0077 · Galeazzi",
+      "endereco": "Av. Danilo Galeazzi, 2001 - Jardim Suzana, CEP: 15050-423, São José do Rio Preto - SP",
+      "cnpj": "11.517.841/0087-67"
+    },
+    {
+      "id": "AMG-0078",
+      "codigo": "0078",
+      "nome": "0078 · Mirandópolis",
+      "endereco": "Av. São Paulo, 731 - Centro, CEP: 16800-000, Mirandópolis - SP",
+      "cnpj": "11.517.841/0089-29"
+    },
+    {
+      "id": "AMG-0079",
+      "codigo": "0079",
+      "nome": "0079 · Tupã",
+      "endereco": "Av. Lélio Pizza, 1450 - Vila Tupã Mirim, CEP: 17603-060, Tupã - SP",
+      "cnpj": "11.517.841/0090-62"
+    },
+    {
+      "id": "AMG-0080",
+      "codigo": "0080",
+      "nome": "0080 · Cambé",
+      "endereco": "Av. Brasil, 963 - Centro, CEP: 86181-010, Cambé - PR",
+      "cnpj": "11.517.841/0091-43"
+    },
+    {
+      "id": "AMG-0082",
+      "codigo": "0082",
+      "nome": "0082 · Foz Do Iguacu",
+      "endereco": "Rua Água Marinha, 1259 - Porto Meira, CEP: 85854-240, Foz do Iguaçu - PR",
+      "cnpj": "11.517.841/0094-96"
+    },
+    {
+      "id": "AMG-0083",
+      "codigo": "0083",
+      "nome": "0083 · Andradina",
+      "endereco": "Av. Rodrigues Alves, 695 - Centro, CEP: 16900-005, Andradina - SP",
+      "cnpj": "11.517.841/0095-77"
+    },
+    {
+      "id": "AMG-0084",
+      "codigo": "0084",
+      "nome": "0084 · Navirai",
+      "endereco": "Av. Dourados, 1104 - Centro, CEP: 79950-000, Naviraí - MS",
+      "cnpj": "11.517.841/0096-58"
+    },
+    {
+      "id": "AMG-0085",
+      "codigo": "0085",
+      "nome": "0085 · Nova Mandacaru",
+      "endereco": "Av. Mandacaru - Parque das Laranjeiras, CEP: 87083-240, Maringá - PR",
+      "cnpj": "11.517.841/0098-10"
+    },
+    {
+      "id": "AMG-0087",
+      "codigo": "0087",
+      "nome": "0087 · José Bonifácio",
+      "endereco": "Av. Joaquim Moreira da Silva, 2850 - São José, CEP: 15200-000, José Bonifácio - SP",
+      "cnpj": "11.517.841/0100-79"
+    },
+    {
+      "id": "AMG-0090",
+      "codigo": "0090",
+      "nome": "0090 · Cruzeiro do Oeste",
+      "endereco": "Rua Professora Odete Oberg, 74, CEP: 87400-000, Cruzeiro do Oeste - PR",
+      "cnpj": "11.517.841/0104-00"
+    },
+    {
+      "id": "AMG-0091",
+      "codigo": "0091",
+      "nome": "0091 · Nova Russia",
+      "endereco": "Av. Ernesto Viléla, 1461 - Nova Rússia, CEP: 84070-000, Ponta Grossa - PR",
+      "cnpj": "11.517.841/0105-83"
+    },
+    {
+      "id": "AMG-0092",
+      "codigo": "0092",
+      "nome": "0092 · Uvaranas",
+      "endereco": "Av. General Carlos Cavalcanti, 4149 - Uvaranas, CEP: 84030-000, Ponta Grossa - PR",
+      "cnpj": "11.517.841/0106-64"
+    },
+    {
+      "id": "AMG-0093",
+      "codigo": "0093",
+      "nome": "0093 · Ponta Grossa Centro",
+      "endereco": "Av. General Carlos Cavalcanti, 22 - Uvaranas, CEP: 84025-000, Ponta Grossa - PR",
+      "cnpj": "11.517.841/0107-45"
+    },
+    {
+      "id": "AMG-0094",
+      "codigo": "0094",
+      "nome": "0094 · Ponta Grossa Orfas",
+      "endereco": "Rua Balduíno Taques, 2100 - Órfãs, CEP: 84015-255, Ponta Grossa - PR",
+      "cnpj": "11.517.841/0108-26"
+    },
+    {
+      "id": "AMG-0095",
+      "codigo": "0095",
+      "nome": "0095 · Pirai Centro",
+      "endereco": "Rua Prefeito Gumercindo Sguario, 138 - Centro, CEP: 84240-042, Piraí do Sul - PR",
+      "cnpj": "11.517.841/0109-07"
+    },
+    {
+      "id": "AMG-0096",
+      "codigo": "0096",
+      "nome": "0096 · União da Vitória I",
+      "endereco": "Av Bento Munhoz Da Rocha Neto, 866, Centro, Uniao da Vitória - PR, CEP: 84600-000",
+      "cnpj": "11.517.841/0113-93"
+    },
+    {
+      "id": "AMG-0097",
+      "codigo": "0097",
+      "nome": "0097 · União da Vitória II",
+      "endereco": "R. Prudente de Morais, 516 - Centro",
+      "cnpj": "11.517.841/0112-02"
+    },
+    {
+      "id": "AMG-0098",
+      "codigo": "0098",
+      "nome": "0098 · Sao Cristovao",
+      "endereco": "Rua Luiza Maria Waldraff, 18 - Bento Munhoz da Rocha, União da Vitória - PR, CEP:84600-000",
+      "cnpj": "11.517.841/0114-74"
+    },
+    {
+      "id": "AMG-0099",
+      "codigo": "0099",
+      "nome": "0099 · São Mateus do Sul",
+      "endereco": "Rua Tenente Max Wolff Filho, 1387 - Centro, São Mateus do Sul - PR",
+      "cnpj": "11.517.841/0115-55"
+    },
+    {
+      "id": "AMG-0003",
+      "codigo": "0003",
+      "nome": "0003 · CD Paiçandu (Loja 03 CD Paiçandu)",
+      "endereco": "Av. Ivaí, 752, Paiçandu - PR",
+      "cnpj": "11.517.841/0049-31"
+    },
+    {
+      "id": "AMG-0745",
+      "codigo": "0745",
+      "nome": "0745 · CD Penápolis (Loja CD Penápolis)",
+      "endereco": "Rod. SP-425 Km 283, Penápolis - SP",
+      "cnpj": "11.517.841/0080-90"
+    },
+    {
+      "id": "AMG-Matriz",
+      "codigo": "Matriz",
+      "nome": "Matriz / Adm Maringá (Acordos)",
+      "endereco": "Av. Carlos Correia Borges, 1188",
+      "cnpj": "11.517.841/0039-60"
+    },
+    {
+      "id": "AMG-RF-MTZ",
+      "codigo": "RF-MTZ",
+      "nome": "Matriz CSD / T.I. Hardware (RF)",
+      "endereco": "Av. Carlos Correia Borges, 1188",
+      "cnpj": "11.517.841/0001-97"
+    },
+    {
+      "id": "AMG-0100",
+      "codigo": "0100",
+      "nome": "0100 · CSD Indústria / EBC (Loja EBC)",
+      "endereco": "Rod. PR-317, Parque Industrial, Maringá - PR",
+      "cnpj": "11.517.841/0079-57"
+    },
+    {
+      "id": "AMG-—",
+      "codigo": "—",
+      "nome": "— · CD Jandaia BR-376 (RF)",
+      "endereco": "Rod. Melo Peixoto BR-376 Km 4,5 (RF)",
+      "cnpj": "11.517.841/0021-30"
+    },
+    {
+      "id": "AMG-0023",
+      "codigo": "0023",
+      "nome": "0023 · Stock Toledo (RF / Cadastro)",
+      "endereco": "Encerrada em 2024-12-01 em gestao_lojas_loja",
+      "cnpj": "11.517.841/0069-85"
+    },
+    {
+      "id": "AMG-—",
+      "codigo": "—",
+      "nome": "— · Depósito Lins R. Aroeira (RF)",
+      "endereco": "Rua Aroeira, 32, Jd. Pinheiro (RF)",
+      "cnpj": "11.517.841/0063-90"
+    },
+    {
+      "id": "AMG-—",
+      "codigo": "—",
+      "nome": "— · CD Paiçandu Filial 0073-61 (RF)",
+      "endereco": "Av. Ivaí, 752 (RF)",
+      "cnpj": "11.517.841/0073-61"
+    },
+    {
+      "id": "AMG-—",
+      "codigo": "—",
+      "nome": "— · Armazém Geral Maringá (RF)",
+      "endereco": "Rua Pioneira Maria Cavalcante Ruy, 619 (RF)",
+      "cnpj": "11.517.841/0088-48"
+    },
+    {
+      "id": "AMG-0761",
+      "codigo": "0761",
+      "nome": "0761 · CD Import SC Araquari (RF / Cadastro)",
+      "endereco": "Rod. BR-280, 5065",
+      "cnpj": "11.517.841/0093-05"
+    },
+    {
+      "id": "AMG-—",
+      "codigo": "—",
+      "nome": "— · Depósito / Atacado Penápolis 0101-50 (RF)",
+      "endereco": "Av. João Rimoli Neto, 1320 (RF)",
+      "cnpj": "11.517.841/0101-50"
+    },
+    {
+      "id": "AMG-—",
+      "codigo": "—",
+      "nome": "— · Depósito Penápolis 0103-11 (RF)",
+      "endereco": "Rod. SP-425 Km 283 (RF)",
+      "cnpj": "11.517.841/0103-11"
+    },
+    {
+      "id": "AMG-0014",
+      "codigo": "0014",
+      "nome": "0014 · MANDACARÚ",
+      "endereco": "AV. MANDACARÚ, 2824 - JARDIM BRASILMARINGÁ - PR - 87083-240",
+      "cnpj": "11.517.841/0014-01"
+    },
+    {
+      "id": "AMG-0086",
+      "codigo": "0086",
+      "nome": "0086 · CONVENIENCIA",
+      "endereco": "MARINGA - PR",
+      "cnpj": "11.517.841/0099-09"
+    },
+    {
+      "id": "AMG-OUTRO",
+      "codigo": "",
+      "nome": "Outro Imóvel / Terreno",
+      "endereco": "Informe o endereço nas observações",
+      "cnpj": ""
+    }
   ],
-  'Avenida': [
-    { id: 'AVE-01', nome: 'Loja 01 - Assis (Rua Floriano)' },
-    { id: 'AVE-02', nome: 'Loja 02 - Assis (Vila Operária)' },
-    { id: 'AVE-04', nome: 'Loja 04 - Cândido Mota' },
-    { id: 'AVE-07', nome: 'Loja 07 - Palmital' },
-    { id: 'AVE-10', nome: 'Loja 10 - Paraguaçu Paulista' },
-    { id: 'AVE-15', nome: 'Loja 15 - Ourinhos' },
-    { id: 'AVE-20', nome: 'Loja 20 - Marília' },
-    { id: 'AVE-25', nome: 'Loja 25 - Santa Cruz do Rio Pardo' },
-    { id: 'AVE-52', nome: 'Loja 52 - Assis (Centro)' },
-    { id: 'AVE-CD', nome: 'CD Casa Avenida' },
-    { id: 'AVE-OUTRO', nome: 'Outro Imóvel / Terreno' }
+  "Avenida": [
+    {
+      "id": "AVE-0002",
+      "codigo": "0002",
+      "nome": "0002 · Loja 0002 - Assis",
+      "endereco": "Av. David Passarinho, 381, Tres Porteiras, CEP: 19807-155, Assis - SP",
+      "cnpj": "44.358.067/0003-30"
+    },
+    {
+      "id": "AVE-0003",
+      "codigo": "0003",
+      "nome": "0003 · Loja 0003 - Assis",
+      "endereco": "Rua J. V. da Cunha e Silva, 751, Centro, CEP: 19800-140, Assis - SP",
+      "cnpj": "44.358.067/0004-10"
+    },
+    {
+      "id": "AVE-0004",
+      "codigo": "0004",
+      "nome": "0004 · Loja 0004 - Assis",
+      "endereco": "Rua J. Nogueira Marmontel, 241, Centro, CEP: 19814-360, Assis - SP",
+      "cnpj": "44.358.067/0005-00"
+    },
+    {
+      "id": "AVE-0007",
+      "codigo": "0007",
+      "nome": "0007 · Loja 0007 - Maracaí",
+      "endereco": "Rua São Paulo, 189, Centro, CEP: 19840-000, Maracaí - SP",
+      "cnpj": "44.358.067/0010-69"
+    },
+    {
+      "id": "AVE-0008",
+      "codigo": "0008",
+      "nome": "0008 · Loja 0008 - Echaporã",
+      "endereco": "Av. Brasil, 309, Centro, CEP: 19830-000, Echaporã - SP",
+      "cnpj": "44.358.067/0013-01"
+    },
+    {
+      "id": "AVE-0009",
+      "codigo": "0009",
+      "nome": "0009 · Loja 0009 - Cândido Mota",
+      "endereco": "Rua São Caetano, 299, Jardim Alvorada, CEP: 19883-030, Cândido Mota - SP",
+      "cnpj": "44.358.067/0012-20"
+    },
+    {
+      "id": "AVE-0010",
+      "codigo": "0010",
+      "nome": "0010 · Loja 0010 - Paraguaçu Paulista",
+      "endereco": "Av. Brasil, 951, Vila Affine, CEP: 19703-016, Presidente Prudente - SP",
+      "cnpj": "44.358.067/0014-92"
+    },
+    {
+      "id": "AVE-0011",
+      "codigo": "0011",
+      "nome": "0011 · Loja 0011 - Cândido Mota",
+      "endereco": "Rua Félix Jabur, 309, Centro, CEP: 19880-043, Cândido Mota - SP",
+      "cnpj": "44.358.067/0015-73"
+    },
+    {
+      "id": "AVE-0012",
+      "codigo": "0012",
+      "nome": "0012 · Loja 0012 - Rancharia",
+      "endereco": "Av. Pedro de Toledo, 1347, Vila Righethi, CEP: 19600-000, Rancharia - SP",
+      "cnpj": "44.358.067/0016-54"
+    },
+    {
+      "id": "AVE-0013",
+      "codigo": "0013",
+      "nome": "0013 · Loja 0013 - Assis",
+      "endereco": "Av. Glória, 303, Vila Glória, CEP: 19806-095, Assis - SP",
+      "cnpj": "44.358.067/0036-06"
+    },
+    {
+      "id": "AVE-0014",
+      "codigo": "0014",
+      "nome": "0014 · Loja 0014 - Ourinhos",
+      "endereco": "Av. Duque de Caxias, 304, Centro, CEP: 19911-800, Ourinhos - SP",
+      "cnpj": "44.358.067/0019-05"
+    },
+    {
+      "id": "AVE-0018",
+      "codigo": "0018",
+      "nome": "0018 · Loja 0018 - Presidente Prudente",
+      "endereco": "Av. Cel. José Soares Marcondes, 2555, Vila Roberto, CEP: 19013-050, Presidente Prudente - SP",
+      "cnpj": "44.358.067/0023-83"
+    },
+    {
+      "id": "AVE-0020",
+      "codigo": "0020",
+      "nome": "0020 · Loja 0020 - Assis",
+      "endereco": "Av. Dom Antônio, 1600, Vila Tênis Clube, CEP: 19806-173, Assis - SP",
+      "cnpj": "44.358.067/0024-64"
+    },
+    {
+      "id": "AVE-0021",
+      "codigo": "0021",
+      "nome": "0021 · Loja 0021 - Tupã",
+      "endereco": "Av. Tabajaras, 1675, Centro, CEP: 17604-020, Tupã - SP",
+      "cnpj": "44.358.067/0035-17"
+    },
+    {
+      "id": "AVE-0023",
+      "codigo": "0023",
+      "nome": "0023 · Loja 0023 - Lins",
+      "endereco": "Rua Floriano Peixoto, 2074, Centro, CEP: 16400-101, Lins - SP",
+      "cnpj": "44.358.067/0027-07"
+    },
+    {
+      "id": "AVE-0025",
+      "codigo": "0025",
+      "nome": "0025 · Loja 0025 - Ourinhos",
+      "endereco": "Av. Domingos Carmelingo Caló, 1975, Loteamento Domingos Garcia, CEP: 19905-136, Ourinhos - SP",
+      "cnpj": "44.358.067/0028-98"
+    },
+    {
+      "id": "AVE-0026",
+      "codigo": "0026",
+      "nome": "0026 · Loja 0026 - Santa Cruz do Rio Pardo",
+      "endereco": "Rua Catarina Etzuco Umazu, 731, Centro, CEP: 18900-083, Santa Cruz do Rio Pardo - SP",
+      "cnpj": "44.358.067/0030-02"
+    },
+    {
+      "id": "AVE-0027",
+      "codigo": "0027",
+      "nome": "0027 · Loja 0027 - Ourinhos",
+      "endereco": "Rua Pedro Alexandre, 383, Vila Gomes, CEP: 19915-491, Ourinhos - SP",
+      "cnpj": "44.358.067/0032-74"
+    },
+    {
+      "id": "AVE-0028",
+      "codigo": "0028",
+      "nome": "0028 · Loja 0028 - Lins",
+      "endereco": "Rua Emilce Junqueira Ferreira Villela, 101, Parque Empresarial Rolande A. Pereira, CEP: 16402-019, Lins - SP",
+      "cnpj": "44.358.067/0038-60"
+    },
+    {
+      "id": "AVE-0029",
+      "codigo": "0029",
+      "nome": "0029 · Loja 0029 - Presidente Prudente",
+      "endereco": "Rua Alvino Gomes Teixeira, 2600, Vila Furquim, CEP: 19030-440, Presidente Prudente - SP",
+      "cnpj": "44.358.067/0039-40"
+    },
+    {
+      "id": "AVE-0030",
+      "codigo": "0030",
+      "nome": "0030 · Loja 0030 - Palmital",
+      "endereco": "Av. Anchieta, 405, Centro, CEP: 19970-054, Palmital - SP",
+      "cnpj": "44.358.067/0040-84"
+    },
+    {
+      "id": "AVE-0031",
+      "codigo": "0031",
+      "nome": "0031 · Loja 0031 - Presidente Epitácio",
+      "endereco": "Av. Presidente Vargas, 23-65, Centro, CEP: 19470-000, Presidente Epitácio - SP",
+      "cnpj": "44.358.067/0043-27"
+    },
+    {
+      "id": "AVE-0032",
+      "codigo": "0032",
+      "nome": "0032 · Loja 0032 - Pirapózinho",
+      "endereco": "Rua José Martinez Padovan, 2470, Jardim São Pedro, CEP: 19200-000, Pirapozinho - SP",
+      "cnpj": "44.358.067/0041-65"
+    },
+    {
+      "id": "AVE-0033",
+      "codigo": "0033",
+      "nome": "0033 · Loja 0033 - Tarumã",
+      "endereco": "Av. das Araras, 240, Vila das Árvores, CEP: 19820-000, Tarumã - SP",
+      "cnpj": "44.358.067/0042-46"
+    },
+    {
+      "id": "AVE-0034",
+      "codigo": "0034",
+      "nome": "0034 · Loja 0034 - Lençóis Paulista",
+      "endereco": "Av. Nove de Julho, 588, Centro, CEP: 18682-000, Lençóis Paulista - SP",
+      "cnpj": "44.358.067/0048-31"
+    },
+    {
+      "id": "AVE-0035",
+      "codigo": "0035",
+      "nome": "0035 · Loja 0035 - Lençóis Paulista",
+      "endereco": "Av. Brasil, 650, Centro, CEP: 18681-060, Lençóis Paulista - SP",
+      "cnpj": "44.358.067/0049-12"
+    },
+    {
+      "id": "AVE-0036",
+      "codigo": "0036",
+      "nome": "0036 · Loja 0036 - Lençóis Paulista",
+      "endereco": "Rua Luiz Biral, 200, Núcleo Habitacional Luís Zillo, CEP: 18685-340, Lençóis Paulista - SP",
+      "cnpj": "44.358.067/0050-56"
+    },
+    {
+      "id": "AVE-0037",
+      "codigo": "0037",
+      "nome": "0037 · Loja 0037 - Piratininga",
+      "endereco": "Rua dos Andradas, 4-A/5, Centro, CEP: 17490-068, Piratininga - SP",
+      "cnpj": "44.358.067/0052-18"
+    },
+    {
+      "id": "AVE-0038",
+      "codigo": "0038",
+      "nome": "0038 · Loja 0038 - Martinópolis",
+      "endereco": "Rua Raimundo Rossi, 790, Centro, CEP: 19500-000, Martinópolis - SP",
+      "cnpj": "44.358.067/0044-08"
+    },
+    {
+      "id": "AVE-0039",
+      "codigo": "0039",
+      "nome": "0039 · Loja 0039 - Garça",
+      "endereco": "Rua Santo Antônio, 365, José Ribeiro, CEP: 17404-506, Garça - SP",
+      "cnpj": "44.358.067/0045-99"
+    },
+    {
+      "id": "AVE-0040",
+      "codigo": "0040",
+      "nome": "0040 · Loja 0040 - Ibitinga",
+      "endereco": "Av. Engenheiro Ivanil Francischini, 13115, Jardim América, CEP: 14945-060, Ibitinga - SP",
+      "cnpj": "44.358.067/0046-70"
+    },
+    {
+      "id": "AVE-0041",
+      "codigo": "0041",
+      "nome": "0041 · Loja 0041 - Presidente Venceslau",
+      "endereco": "Av. Tiradentes, 700, Centro, CEP: 19400-097, Presidente Venceslau - SP",
+      "cnpj": "44.358.067/0047-50"
+    },
+    {
+      "id": "AVE-0042",
+      "codigo": "0042",
+      "nome": "0042 · Loja 0042 - Troyano São Francisco",
+      "endereco": "Av. Presidente Roosevelt, 1715, São Francisco, CEP: 17904-014, Dracena - SP",
+      "cnpj": "44.358.067/0053-07"
+    },
+    {
+      "id": "AVE-0043",
+      "codigo": "0043",
+      "nome": "0043 · Loja 0043 - Troyano Loja 2",
+      "endereco": "Av. José Bonifácio, 1806, Centro, CEP: 17900-013, Dracena - SP",
+      "cnpj": "44.358.067/0054-80"
+    },
+    {
+      "id": "AVE-0044",
+      "codigo": "0044",
+      "nome": "0044 · Loja 0044 - Troyano Loja 3",
+      "endereco": "Av. Rui Barbosa, 497, Centro, CEP: 17900-249, Dracena - SP",
+      "cnpj": "44.358.067/0055-60"
+    },
+    {
+      "id": "AVE-0045",
+      "codigo": "0045",
+      "nome": "0045 · Loja 0045 - Troyano Junqueira",
+      "endereco": "Rua Rui Barbosa, 1080, Vila Santo Antônio, CEP: 17890-000, Junqueirópolis - SP",
+      "cnpj": "44.358.067/0056-41"
+    },
+    {
+      "id": "AVE-0047",
+      "codigo": "0047",
+      "nome": "0047 · Loja 0047 - Troyano Tupi",
+      "endereco": "Av. Nove de Julho, 1414, Vila Camargo, CEP: 17930-000, Tupi Paulista - SP",
+      "cnpj": "44.358.067/0059-94"
+    },
+    {
+      "id": "AVE-0048",
+      "codigo": "0048",
+      "nome": "0048 · Loja 0048 - Ourinhos - La Villa",
+      "endereco": "Rua do Expedicionário, 1315, Jardim Matilde, CEP: 19901-630, Ourinhos - SP",
+      "cnpj": "44.358.067/0060-28"
+    },
+    {
+      "id": "AVE-0051",
+      "codigo": "0051",
+      "nome": "0051 · Loja 0051 - Osvaldo Cruz",
+      "endereco": "Alameda Vasco Pigozzi, 100 - Centro",
+      "cnpj": "44.358.067/0061-09"
+    },
+    {
+      "id": "AVE-0052",
+      "codigo": "0052",
+      "nome": "0052 · 52",
+      "endereco": "AV. WALTER ANTÔNIO FONTANA - VILA CLAUDIAASSIS - SP - 19815-340",
+      "cnpj": "44.358.067/0063-70"
+    },
+    {
+      "id": "AVE-MTZ",
+      "codigo": "MTZ",
+      "nome": "MTZ · Loja CD / Matriz Assis",
+      "endereco": "R. Governador Garcez, 381, Assis - SP",
+      "cnpj": "44.358.067/0001-78"
+    },
+    {
+      "id": "AVE-0060 / 0400",
+      "codigo": "0060 / 0400",
+      "nome": "0060 / 0400 · CD 1 / CD 2 Cândido Mota",
+      "endereco": "Sítio Filomena, s/n, Água do Miranda, Cândido Mota - SP",
+      "cnpj": "44.358.067/0037-89"
+    },
+    {
+      "id": "AVE-0204",
+      "codigo": "0204",
+      "nome": "0204 · Santa Catarina CD (Lençóis Paulista)",
+      "endereco": "R. Cândido Alvim de Paula, 291, Jd. Ubirama (RF por endereço)",
+      "cnpj": "44.358.067/0051-37"
+    },
+    {
+      "id": "AVE-0403",
+      "codigo": "0403",
+      "nome": "0403 · Supermercados Avenida CD 2 90 (Penápolis)",
+      "endereco": "Rod. Assis Chateaubriand, s/n, Penápolis - SP (RF por endereço)",
+      "cnpj": "44.358.067/0062-90"
+    },
+    {
+      "id": "AVE-0046",
+      "codigo": "0046",
+      "nome": "0046 · TROYANO MAIS",
+      "endereco": "R. MESSIAS FERREIRA DA PALMA, 417 - CENTRO, DRACENA - SP, 17900-000",
+      "cnpj": "44.358.067/0058-03"
+    },
+    {
+      "id": "AVE-OUTRO",
+      "codigo": "",
+      "nome": "Outro Imóvel / Terreno",
+      "endereco": "Informe o endereço nas observações",
+      "cnpj": ""
+    }
   ],
-  'Paraná': [
-    { id: 'PRN-01', nome: 'Loja 01 - Campo Mourão (Centro)' },
-    { id: 'PRN-02', nome: 'Loja 02 - Campo Mourão (Lar Paraná)' },
-    { id: 'PRN-03', nome: 'Loja 03 - Cianorte' },
-    { id: 'PRN-04', nome: 'Loja 04 - Goioerê' },
-    { id: 'PRN-06', nome: 'Loja 06 - Ivaiporã' },
-    { id: 'PRN-08', nome: 'Loja 08 - Maringá' },
-    { id: 'PRN-10', nome: 'Loja 10 - Pitanga' },
-    { id: 'PRN-ATACADO', nome: 'Paraná Atacado' },
-    { id: 'PRN-CD', nome: 'CD Paraná' },
-    { id: 'PRN-OUTRO', nome: 'Outro Imóvel / Terreno' }
+  "Paraná": [
+    {
+      "id": "PRN-0001",
+      "codigo": "0001",
+      "nome": "0001 · Matriz",
+      "endereco": "Rua Miguel Luiz Pereira, 1536, CEP: 87305-135, Campo Mourão - PR",
+      "cnpj": "76.260.017/0001-40"
+    },
+    {
+      "id": "PRN-0002",
+      "codigo": "0002",
+      "nome": "0002 · Supermercados - Ivaiporã",
+      "endereco": "Av. Brasil, 740, CEP: 86870-000, Ivaiporã - PR",
+      "cnpj": "76.260.017/0002-20"
+    },
+    {
+      "id": "PRN-0003",
+      "codigo": "0003",
+      "nome": "0003 · Máx",
+      "endereco": "Av. Irmãos Pereira, 1500, CEP: 87300-010, Campo Mourão - PR",
+      "cnpj": "76.260.017/0003-01"
+    },
+    {
+      "id": "PRN-0005",
+      "codigo": "0005",
+      "nome": "0005 · Família",
+      "endereco": "Rod. BR-158 Avelino Piacentini, 90, CEP: 87309-145, Campo Mourão - PR",
+      "cnpj": "76.260.017/0005-73"
+    },
+    {
+      "id": "PRN-0006",
+      "codigo": "0006",
+      "nome": "0006 · Atacadista - Ivaiporã",
+      "endereco": "Av. Ladislau Gil Fernandez, 2020, CEP: 86870-000, Ivaiporã - PR",
+      "cnpj": "76.260.017/0006-54"
+    },
+    {
+      "id": "PRN-0008",
+      "codigo": "0008",
+      "nome": "0008 · Goioerê",
+      "endereco": "Av. 19 de Agosto, 1270, CEP: 87360-000, Goioerê - PR",
+      "cnpj": "76.260.017/0008-16"
+    },
+    {
+      "id": "PRN-0009",
+      "codigo": "0009",
+      "nome": "0009 · Pitanga I",
+      "endereco": "Rua XV de Novembro, 211, CEP: 85200-000, Pitanga - PR",
+      "cnpj": "76.260.017/0009-05"
+    },
+    {
+      "id": "PRN-0010",
+      "codigo": "0010",
+      "nome": "0010 · Campo Mourão",
+      "endereco": "Av. Presidente Kennedy, 2026, CEP: 87306-000, Campo Mourão - PR",
+      "cnpj": "76.260.017/0010-30"
+    },
+    {
+      "id": "PRN-0011",
+      "codigo": "0011",
+      "nome": "0011 · Assis",
+      "endereco": "Rua Sete de Setembro, 701, CEP: 85935-000, Assis Chateaubriand - PR",
+      "cnpj": "76.260.017/0011-11"
+    },
+    {
+      "id": "PRN-0012",
+      "codigo": "0012",
+      "nome": "0012 · Manoel Ribas",
+      "endereco": "Rua Duque de Caxias, 81, CEP: 85260-000, Manoel Ribas - PR",
+      "cnpj": "76.260.017/0012-00"
+    },
+    {
+      "id": "PRN-0013",
+      "codigo": "0013",
+      "nome": "0013 · Ivaipora Catedral",
+      "endereco": "Rua Santa Catarina, 880 A, CEP: 86870-000, Ivaiporã - PR",
+      "cnpj": "76.260.017/0013-83"
+    },
+    {
+      "id": "PRN-0014",
+      "codigo": "0014",
+      "nome": "0014 · Ubiratã",
+      "endereco": "Av. Yolanda Loureiro De Carvalho, 1069, Centro, CEP: 85440-000, Ubiratã - PR",
+      "cnpj": "76.260.017/0014-64"
+    },
+    {
+      "id": "PRN-0015",
+      "codigo": "0015",
+      "nome": "0015 · Pinhao",
+      "endereco": "Av Trifon Hanycz, 68. Centro - Pinhão - PR CEP: 85170-082",
+      "cnpj": "76.260.017/0015-45"
+    },
+    {
+      "id": "PRN-0016",
+      "codigo": "0016",
+      "nome": "0016 · Entre Rios",
+      "endereco": "Michael Moor, 1445. Sala Comercial 4. Entre Rios Guarapuava - PR CEP: 85139-400",
+      "cnpj": "76.260.017/0016-26"
+    },
+    {
+      "id": "PRN-0017",
+      "codigo": "0017",
+      "nome": "0017 · Francisco Delle",
+      "endereco": "R. Francisco Delle, 30 - Pinhão, PR",
+      "cnpj": "76.260.017/0017-07"
+    },
+    {
+      "id": "PRN-0018",
+      "codigo": "0018",
+      "nome": "0018 · Pitanga II",
+      "endereco": "Av Presidente Getúlio Vargas, 920. Sala Comercial 1. Pitanguinha CEP: 85201-504",
+      "cnpj": "76.260.017/0018-98"
+    },
+    {
+      "id": "PRN-0004",
+      "codigo": "0004",
+      "nome": "0004 · C.D. Paraná I (Campo Mourão)",
+      "endereco": "R. Via do Trabalhador, 437, Campo Mourão - PR",
+      "cnpj": "76.260.017/0004-92"
+    },
+    {
+      "id": "PRN-0019",
+      "codigo": "0019",
+      "nome": "0019 · C.D. Paraná II (Campo Mourão)",
+      "endereco": "R. Cacanjure, 883, Jd. Pio XII, Campo Mourão - PR (RF)",
+      "cnpj": "76.260.017/0019-79"
+    },
+    {
+      "id": "PRN-0007",
+      "codigo": "0007",
+      "nome": "0007 · NAO INFO",
+      "endereco": "NAO INFO - PR",
+      "cnpj": "76.260.017/0007-35"
+    },
+    {
+      "id": "PRN-OUTRO",
+      "codigo": "",
+      "nome": "Outro Imóvel / Terreno",
+      "endereco": "Informe o endereço nas observações",
+      "cnpj": ""
+    }
   ]
 };
 
@@ -551,16 +1824,19 @@ document.addEventListener('DOMContentLoaded', () => {
             </label>
             <div class="loja-picker" data-uid="${nota.uid}">
               <button type="button" class="loja-picker-btn ${nota.unidadeLoja ? '' : 'placeholder'}" aria-expanded="false">
-                <span class="loja-picker-label">${escapeHtml(nota.unidadeLoja || 'Selecione a Unidade / Loja')}</span>
+                <span class="loja-picker-label">${escapeHtml(nota.unidadeLojaLabel || nota.unidadeLoja || 'Selecione a Unidade / Loja')}</span>
                 <i data-lucide="chevron-down" style="width:16px; height:16px; flex-shrink:0; color:var(--text-muted);"></i>
               </button>
               <div class="loja-picker-menu">
-                <input type="text" class="loja-picker-search" placeholder="Buscar loja, cidade ou CD...">
+                <input type="text" class="loja-picker-search" placeholder="Buscar loja, rua, bairro, cidade ou CD...">
                 <div class="loja-picker-list">
                   ${lojas.map((l) => `
-                    <button type="button" class="loja-picker-opt ${nota.unidadeLoja === l.nome ? 'selected' : ''}" data-loja="${escapeHtml(l.nome)}">
-                      <span>${escapeHtml(l.nome)}</span>
-                      ${nota.unidadeLoja === l.nome ? '<i data-lucide="check" style="width:14px; height:14px;"></i>' : ''}
+                    <button type="button" class="loja-picker-opt ${nota.unidadeLoja === l.nome ? 'selected' : ''}" data-loja="${escapeHtml(l.nome)}" data-id="${escapeHtml(l.codigo || l.id || '')}" data-cnpj="${escapeHtml(l.cnpj || '')}" data-end="${escapeHtml(l.endereco || '')}">
+                      <div class="loja-opt-info">
+                        <span class="loja-opt-nome">${escapeHtml(l.nome)}</span>
+                        ${l.endereco ? `<span class="loja-opt-end">${escapeHtml(l.endereco)}</span>` : ''}
+                      </div>
+                      ${nota.unidadeLoja === l.nome ? '<i data-lucide="check" style="width:14px; height:14px; flex-shrink:0;"></i>' : ''}
                     </button>
                   `).join('')}
                 </div>
@@ -698,6 +1974,9 @@ document.addEventListener('DOMContentLoaded', () => {
           if (nota.investida !== novaInv) {
             nota.investida = novaInv;
             nota.unidadeLoja = '';
+            nota.unidadeLojaLabel = '';
+            nota.lojaId = '';
+            nota.cnpjTomadorEsperado = '';
             renderizarNotas();
           }
         });
@@ -755,6 +2034,9 @@ document.addEventListener('DOMContentLoaded', () => {
       lojaList.querySelectorAll('.loja-picker-opt').forEach((opt) => {
         opt.addEventListener('click', () => {
           nota.unidadeLoja = opt.dataset.loja;
+          nota.lojaId = opt.dataset.id || '';
+          nota.cnpjTomadorEsperado = opt.dataset.cnpj || '';
+          nota.unidadeLojaLabel = opt.dataset.end ? `${opt.dataset.loja} — ${opt.dataset.end}` : opt.dataset.loja;
           lojaPicker.classList.remove('open');
           renderizarNotas();
         });
@@ -959,8 +2241,9 @@ document.addEventListener('DOMContentLoaded', () => {
           emailRecibo: locador.email,
           telefone: locador.telefone,
           investida: nota.investida,
-          lojaId: nota.unidadeLoja,
+          lojaId: nota.lojaId || nota.unidadeLoja,
           lojaNome: nota.unidadeLoja,
+          cnpjTomadorEsperado: nota.cnpjTomadorEsperado || undefined,
           espaco: espacoStr,
           competencia: inputCompetencia.value,
           numeroNf: xmlInfo.numero || nota.codigoContrato.trim() || 'S/N',
